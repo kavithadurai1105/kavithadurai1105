@@ -1,39 +1,44 @@
 # Hi, I'm Kavitha!
 
-**Data Analytics | Python | SQL | Power BI | Machine Learning**
+**Aspiring AI/ML Engineer | Python | Machine Learning | Data Structures & Algorithms**
 
-I enjoy turning business problems into structured, data-driven solutions. My portfolio brings together analytics, algorithmic problem-solving and practical Python development, with a focus on clear explanations, reliable data and reproducible work.
+I'm pursuing a career in Artificial Intelligence and Machine Learning, building practical Python solutions that turn real-world problems into well-defined, data-driven experiments. My focus is on understanding how models learn, choosing the right algorithms and evaluating results rigorously.
 
-## Technical focus
+## AI/ML technical focus
 
 | Area | Tools and concepts |
 | --- | --- |
-| Programming & data | Python, SQL, Pandas, NumPy |
-| Analytics & reporting | Power BI, Excel, data cleaning, exploratory data analysis |
-| Machine learning | Feature engineering, supervised and unsupervised learning, model evaluation |
-| Problem-solving | Data structures, algorithms, complexity analysis and testing |
+| Machine learning | Supervised and unsupervised learning, classification, regression, clustering and ensemble methods |
+| Data preparation | Data cleaning, exploratory analysis, feature engineering, encoding, scaling and feature selection |
+| Model evaluation | Cross-validation, performance metrics, hyperparameter tuning and data leakage prevention |
+| Python ecosystem | Python, Pandas, NumPy, scikit-learn and Jupyter Notebook |
+| Algorithmic problem-solving | Data structures, graph algorithms, searching, sorting, complexity analysis and testing |
+| Supporting analytics | SQL, Power BI and Excel |
 
-## Featured portfolio
+## Featured projects
 
 ### [Advanced Python: Data Structures & Algorithms](https://github.com/kavithadurai1105/DSA-concept-Project)
 
-A work-in-progress portfolio of nine industry-inspired projects integrating data structures with practical algorithms, from graph-based transit analysis to claims deduplication, inventory management and retail analytics.
+An in-development portfolio of nine industry-focused Python projects integrating data structures and algorithms. The aim is to strengthen the algorithmic foundations, efficient data processing and software problem-solving skills that support AI/ML engineering.
 
-**Current project:** [Urban Transit Route & Disruption Analyzer](https://github.com/kavithadurai1105/DSA-concept-Project/tree/main/01_Graphs_Urban_Transit) — exploring graph representation, traversal and shortest-path algorithms on public subway schedule data.
+**Current project:** [Urban Transit Route & Disruption Analyzer](https://github.com/kavithadurai1105/DSA-concept-Project/tree/main/01_Graphs_Urban_Transit) — exploring graph representations, traversal and shortest-path algorithms using public subway schedule data.
 
 [Explore the full project roadmap →](https://github.com/kavithadurai1105/DSA-concept-Project#project-index)
 
-## How I approach projects
+## My approach to machine learning
 
-- Start with the business question and validate the dataset.
-- Select appropriate data structures and algorithms, and explain the trade-offs.
-- Compare straightforward and optimized approaches with meaningful tests and benchmarks.
-- Document assumptions, limitations and reproducible results.
+- Define the business problem and validate the data before modelling.
+- Design preprocessing and feature-selection workflows that avoid data leakage.
+- Establish a baseline, compare models and choose appropriate evaluation metrics.
+- Explain algorithm choices, trade-offs, assumptions and limitations.
+- Aim for reproducible experiments, clean Python code and transparent documentation.
 
-## Currently learning
+## Current learning goals
 
-I'm deepening my Python engineering, SQL, machine learning and algorithm design skills through hands-on projects. My goal is to build solutions that are useful, understandable and technically defensible.
+- Develop end-to-end machine learning projects with structured pipelines and meaningful evaluation.
+- Strengthen advanced Python, DSA and efficient algorithm design.
+- Progress toward practical AI engineering and model deployment skills.
 
 ---
 
-Thanks for visiting my portfolio. I'm continuously learning and adding new work as projects progress.
+I'm continuously building this portfolio to demonstrate my growth toward AI/ML engineering roles, one well-documented project at a time.
